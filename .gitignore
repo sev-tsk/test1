@@ -1,0 +1,14 @@
+venv/
+env/
+.venv/
+
+__pychache__/
+
+*.db
+*.sqlite3
+*.csv
+*.pkl
+
+dist/
+build/
+*.egg-info/
